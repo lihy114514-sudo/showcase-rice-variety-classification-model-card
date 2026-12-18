@@ -1,0 +1,40 @@
+# Public raw data and regenerated analysis artifacts
+data/raw/*
+data/processed/*
+results/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/.gitkeep
+
+# Python and application cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.venv/
+.vendor/
+*.egg-info/
+
+# Course and private material must never enter this repository
+assignment/
+coursework/
+notebooks/
+.ipynb_checkpoints/
+*.ipynb
+*.pdf
+*.zip
+*.arff
+*.parquet
+*.joblib
+
+# Private inputs, credentials and local exports
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.docx
+*.pth
+*.pt
+*.xlsx
+*.csv
